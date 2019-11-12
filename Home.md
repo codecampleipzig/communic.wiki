@@ -46,8 +46,7 @@ Here you can find a list of the labels we are using and their description.
 ## Issues Templates
 How to access and use the templates for the issues.
 
-|Label Name|Description|When to use it|How to use it|
-|---|---|---|---|
-|New User Story|Create a new User Story|Everytime we want to add a new user story|Filled all the required fields|
-
+|Label Name|Path|Description|When to use it|How to use it|
+|---|---|---|---|---|
+|New User Story|communic/.github/ISSUE_TEMPLATE/new-user-story.md|Create a new User Story|Everytime we want to add a new user story|Filled all the required fields|
 
