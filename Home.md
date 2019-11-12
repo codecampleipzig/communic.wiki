@@ -27,9 +27,9 @@ Be Nice!
 
 #### Team 2 Wingardium Codiosaaa
 - Full Name: Wingardium Codiosaaa
-- Product Owner:
+- Product Owner: Iko
 - Scrum Master: Mariana
-- Developers:
+- Developers: Kaab, Andrés
 
 #### Team 3 SHA
 - Name: Screaming Hairy Armadillos
