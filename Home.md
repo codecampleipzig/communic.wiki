@@ -16,6 +16,7 @@ Be Nice!
 |Name|Github Profile|Role|Status|
 |---|---|---|---|
 |Bea|@TrizML|PO-SHA|Active|
+|Nico|@NicolasAranedaHinrichs|SM-SHA|Active|
 
 ### Teams
 #### Team 1 LSD
