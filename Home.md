@@ -1,5 +1,5 @@
 # Welcome to the Communic wiki!
-This is not the project documentation file but a tool for documentation and communication the project management. We will be using this wiki to structure and format the SCRUM board and user stories (issues). 
+This is not the project documentation file but a tool for document the project management. We will be using this wiki to structure and format the SCRUM board and user stories (issues). 
 
 ❗️ Think about this like a **Communic SCRUM Styleguide**.
 
