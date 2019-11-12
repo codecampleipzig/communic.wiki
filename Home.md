@@ -32,7 +32,7 @@ Be Nice!
 - Scrum Master: Mariana
 - Developers: Kaab, Andrés
 
-#### Team 3 SHA
+#### [Team 3 SHA](/Team-3-SHA)
 - Name: Screaming Hairy Armadillos
 - Product Owner: Bea
 - Scrum Master: Nico
