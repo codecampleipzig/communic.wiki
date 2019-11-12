@@ -12,10 +12,42 @@ This is not the project documentation file but a tool for documentation and comm
 
 ## General Information
 Be Nice!
+### Project Participants
+|Name|Github Profile|Role|Status|
+|---|---|---|---|
+|Bea|@TrizML|PO-SHA|Active|
+
+### Teams
+#### Team 1 LSD
+- Name: 
+- Product Owner:
+- Scrum Master: Lena
+- Developers:
+
+#### Team 2 Wingardium Codiosaaa
+- Full Name: Wingardium Codiosaaa
+- Product Owner:
+- Scrum Master: Mariana
+- Developers:
+
+#### Team 3 SHA
+- Name: Screaming Hairy Armadillos
+- Product Owner: Bea
+- Scrum Master: Nico
+- Developers: Simona, Annahita
 
 ## Labels
 Here you can find a list of the labels we are using and their description.
 
+|Label Name|Description|When to use it|How to use it|
+|---|---|---|---|
+|Sprint_1|qwerty|qwerty|qwerty|qwerty|
+
 ## Issues Templates
 How to access and use the templates for the issues.
+
+|Label Name|Description|When to use it|How to use it|
+|---|---|---|---|
+|New User Story|Create a new User Story|Everytime we want to add a new user story|Filled all the required fields|
+
 
