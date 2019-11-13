@@ -21,10 +21,10 @@ Be Nice!
 
 ### Teams
 #### Team 1 LSD
-- Name: 
-- Product Owner:
-- Scrum Master: Lena
-- Developers:
+- Full Name: Something with Sexy and Dolphins. Don' remember...
+- Product Owner: Björn
+- Scrum Master: Lenin
+- Developers: Nick, Hannah/Pauline, Mau Zidong
 
 #### Team 2 Wingardium Codiosaaa
 - Full Name: Wingardium Codiosaaa
