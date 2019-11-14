@@ -43,7 +43,8 @@ Here you can find a list of the labels we are using and their description.
 
 |Label Name|Description|When to use it|How to use it|
 |---|---|---|---|
-|Sprint_1|qwerty|qwerty|qwerty|qwerty|
+|Sprint_1|In which sprint was the issue added to a sprint backlog|qwerty|qwerty|
+|new|A new issue you didn't introduce in a meeting yet|qwerty|qwerty|
 
 ## Issues Templates
 How to access and use the templates for the issues.
