@@ -39,6 +39,7 @@ Be Nice!
 - Developers: Simona, Annahita
 
 ## Labels
+⛑ WIP
 Here you can find a list of the labels we are using and their description.
 
 |Label Name|Description|When to use it|How to use it|
@@ -47,7 +48,12 @@ Here you can find a list of the labels we are using and their description.
 |new|A new issue you didn't introduce in a meeting yet|qwerty|qwerty|
 
 ## Issues Templates
+⛑ WIP
 How to access and use the templates for the issues.
+
+To be added:
+- spikes
+- meetings
 
 |Label Name|Path|Description|When to use it|How to use it|
 |---|---|---|---|---|
