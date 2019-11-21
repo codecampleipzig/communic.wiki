@@ -5,19 +5,29 @@ This page contains a list of all of the components for which we would need to cr
 
 ## [Content](#content)
 - [Testing checklist](#test-details)
+- [Best practices](#best-practices)
 - [Useful resources for various testing aspects](#useful-resources)
 - [Components per team](#components-per-team)
 - [Important notes](#important-notes)
 
-## Test details
+## Testing checklist
 
 We would need to take care to cover the following checklist in our component (unit) testing:
 * TBD
 
 Back to [Content](#content)
 
+## Best practices when writing tests
+* Use beforeEach() to set up the context for your tests.
+* Make sure the string descriptions you put in describe() and it() make sense as output.
+* Use after() and afterEach() to cleanup your tests if there is any state that may bleed over.
+* If any one test is over 10 lines of code, you may need to refactor the test.
+* If you find yourself repeating the same code for many tests, refactor the common code into a helper function.
+
+Back to [Content](#content)
+
 ## Useful resources for various testing aspects
-Please note that the resources below may contain specifics regarding Angular tests with Karma. However, general concepts are explained in there and can be used for our testing with Jest.
+Please note that the resources below may contain specifics regarding Angular tests with Karma. However, general concepts are explained in there and can be used for testing with Jest.
 
 * [Angular Testing Guide](https://angular.io/guide/testing)
   * [Service testing](https://angular.io/guide/testing#service-tests)
