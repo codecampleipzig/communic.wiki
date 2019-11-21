@@ -14,7 +14,7 @@ Please add corresponding issues/items for writing tests in the current sprint wh
 We would need to take care to cover the following checklist in our component(unit) testing:
 * TBD
 
-_Go back to [Content](#content)_
+Back to [Content](#content)
 
 ## Useful resources for various testing aspects
 Please note that the resources below may contain specifics regarding Angular tests with Karma. However, general concepts are explained in there and can be used for our testing with Jest.
@@ -26,7 +26,7 @@ Please note that the resources below may contain specifics regarding Angular tes
 
 * [Angular Unit Testing Quick Start](http://angulartestingquickstart.com/)
 
-_Go back to [Content](#content)_
+Back to [Content](#content)
 
 ## Components per team
 |Branch|Latest check| 
@@ -60,7 +60,7 @@ _Go back to [Content](#content)_
 * [ ] signup-form
 * [ ] auth service
 
-_Go back to [Content](#content)_
+Back to [Content](#content)
 
 ## Important notes
 * The component is the template (.html) and the class (.ts) working together. So in our component .spec.ts file we can write tests that check the DOM part of the component and tests that check the component class with all its methods and properties.
@@ -68,4 +68,4 @@ _Go back to [Content](#content)_
 **Example:**
 TBD
 
-_Go back to [Content](#content)_
+Back to [Content](#content)
