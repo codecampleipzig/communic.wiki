@@ -1,7 +1,7 @@
 # Welcome to the Testing checklist wiki
 
 This page contains a list of all of the components for which we would need to create or update tests.
-Dear Product Owners, please add corresponding issues/items for writing tests in the current sprint where components are being developed (or for already developed components that need test coverage).
+<p>Dear Product Owners, please add corresponding issues/items for writing tests in the current sprint where components are being developed (or for already developed components that need test coverage).</p>
 
 ## [Content](#content)
 - [Test details](#test-details)
