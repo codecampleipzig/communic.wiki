@@ -4,7 +4,7 @@ This page contains a list of all of the components for which we would need to cr
 <p>Dear Product Owners, please add corresponding issues/items for writing tests in the current sprint where components are being developed (or for already developed components that need test coverage).</p>
 
 ## [Content](#content)
-- [Test details](#test-details)
+- [Testing checklist](#test-details)
 - [Useful resources for various testing aspects](#useful-resources)
 - [Components per team](#components-per-team)
 - [Important notes](#important-notes)
