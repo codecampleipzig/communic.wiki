@@ -11,7 +11,7 @@ This page contains a list of all of the components for which we would need to cr
 
 ## Test details
 
-We would need to take care to cover the following checklist in our component(unit) testing:
+We would need to take care to cover the following checklist in our component (unit) testing:
 * TBD
 
 Back to [Content](#content)
