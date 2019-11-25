@@ -16,7 +16,8 @@ We can divide documentation in pre-development-documentation, on-development-doc
 - Naming conventions: use self-explainatory names for your functions and variables, so people can understand your code without having difficulties
 - Functions: use typedoc comments on top of all your functions, which explains how it works
 - Components: set typedoc comments on top of all you components, which explains what it does
-- User Stories: Once you finished a user story, let you team have a look on it. Ask you team members, if they can read your code and see, where issues are in udnerstanding
+- User Stories: Once you finished a user story, let you team have a look on it. Ask you team members, if they can read your code and see, where issues are in udnerstanding. If you have something very complex, where you need to write text, go to...
+- Docomentation folder in communic: We have a docu folder in our commmunic project. Here you can put a markdown file and explain, what you code is doing and others can use it
 
 Doing those things already help a lot and are the foundation of a documentation.
 If you encounter things, where you do not know what to do or how to handle it, approach Iko. He is responsible for documentation and will be your documentation guru for the project work.
