@@ -1,0 +1,19 @@
+# Documentation Guidelines
+
+Here you can everything related to documentation and how to set up documentation for your code.
+
+We are going to work with typedoc, a tool which Simon has introduced to us. (it is the same as jsdoc, but just for typescript)
+As we have discussed before in classes, documentation is important for stakeholders and developers, who are going to work with our code in the future. (Code Camp Class 2!)
+
+## What needs to be in a good documnentation?
+
+The rule of the golden middle does also apply on documentation. Extensive and super detailed documentation is a waste of time and energy, on the same hand no one can work with a super minimalistic documentation.
+
+We can divide documentation in pre-development-documentation, on-development-documentation and post-development-documentation. In our case we will focus on the on-development-documentation.
+
+## Basic To-Do´s for Documentation
+
+- Naming conventions: use self-explainatory names for your functions and variables, so people can understand your code without having difficulties
+- Typedoc: 
+-- Functions: use typedoc comments on top of all your functions, which explains how it works
+-- Components: set typedoc comments on top of all you components, which explains what it does
