@@ -13,7 +13,10 @@ This page contains a list of all of the components for which we would need to cr
 ## Testing checklist
 
 We would need to take care to cover the following checklist in our component (unit) testing:
+
 * TBD
+
+You can check some Agular-recipes [here](https://github.com/juristr/angular-testing-recipes)
 
 Back to [Content](#content)
 
