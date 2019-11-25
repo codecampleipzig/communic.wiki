@@ -5,7 +5,7 @@ Here you can everything related to documentation and how to set up documentation
 We are going to work with typedoc, a tool which Simon has introduced to us. (it is the same as jsdoc, but just for typescript)
 As we have discussed before in classes, documentation is important for stakeholders and developers, who are going to work with our code in the future. (Code Camp Class 2!)
 
-## What needs to be in a good documnentation?
+## What needs to be in a good documentation?
 
 The rule of the golden middle does also apply on documentation. Extensive and super detailed documentation is a waste of time and energy, on the same hand no one can work with a super minimalistic documentation.
 
