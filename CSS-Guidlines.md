@@ -1,19 +1,27 @@
-_&copy; [LSD Team](https://github.com/codecampleipzig/communic/projects/1)
-
 ## Contents
 
-* [Guidelines](#guidelines)
-   * [Refracture](#refracture)
-   * [.kebab-case](#kebab-case)
-   * [Global Styles & Utility Classes](#global-styles--utility-classes)
-   * [Use CSS Variables for Colors,...](#use-css-variables-for-colors)
-   * [Use the :host Selector](#use-the-host-selector)
-   * [Font Awesome Icon Font](#font-awesome-icon-font)
-   * [Montserrat Font](#montserrat-font)
-* [Best practice](#best-practice)
-   * [Button's](#buttons)
-* [Mozilla's MDN CSS Guidelines](#mozillas-mdn-css-guidelines)
-* [Mozilla's _Organizing your CSS_ Tipps](#mozillas-organizing-your-css-tipps)
+<!-- TOC -->
+
+- [Contents](#contents)
+- [Guidelines](#guidelines)
+   - [Refracture](#refracture)
+   - [kebab-case](#kebab-case)
+   - [Global Styles & Utility Classes](#global-styles--utility-classes)
+   - [Use the :host Selector](#use-the-host-selector)
+   - [Use CSS Variables for Colors,...](#use-css-variables-for-colors)
+   - [Font Awesome Icon Font](#font-awesome-icon-font)
+      - [Button with Icon example](#button-with-icon-example)
+   - [Montserrat Font](#montserrat-font)
+- [Styleguides](#styleguides)
+   - [Buttons](#buttons)
+   - [Forms](#forms)
+   - [Utilities](#utilities)
+   - [Modules](#modules)
+- [Further Reads](#further-reads)
+   - [Mozilla's MDN CSS Guidelines](#mozillas-mdn-css-guidelines)
+   - [Mozilla's Organizing your CSS Hints](#mozillas-organizing-your-css-hints)
+
+<!-- /TOC -->
 
 ## Guidelines
 
@@ -22,13 +30,13 @@ While & after writing CSS, refacture and try to make the structure and the namin
 
 ---
 
-### .kebab-case
+### kebab-case
 Use kebab-case styling for class names. Make sure your class names are clear and understandable!
 
 ---
 
 ### Global Styles & Utility Classes
-Check if some of the properties you wrote in your components could be needed somewhere else?
+Check if some of the properties you wrote in your components could be needed somewhere else.
 
 Global Styles are structured in:
 - Global CSS Variables
@@ -36,86 +44,29 @@ Global Styles are structured in:
 - Text, Headlines, Plain HTML Elements
 - Buttons and Forms
 - Utilities
+- Modules
 
-Place them at the top of your components file and write a comment to point out which part should be put to global styles.css. Write comments for the classes and properties if unclear.
+Place them at the top of your components css file and write a comment to point out which part should be put to global styles.css.
 
-These are utility classes that everyone can make use of to not write basic stuff over and over again.
-
-#### Globals Example
-Let's change the default behaviour of plain HTML Elements globally, so we may not need any classes for example for headings.
-```css
-p {
-   line-height: 1.5;
-}
-```
-
-#### Utility Example
-We often use `ul` & `li` Elements for Lists. Those get a bullet-point and margin & padding,... by default. Let's create a class `.unstyledList` to reset that style easyly. It's a nice utility.
-
-```css
-.unstyledList {
-   list-style: none;
-   margin: 0;
-   padding: 0;
-}
-
-.unstyledList>li {
-   margin:0;
-   padding:0;
-}
-```
-
-#### Module Example
-We all need the Card Style for the Login Card, the Project Cards, or the Projects Sections. We can use a global .card Class to share a equal the styling.
-
-```css
-.card {
-  ...
-  /* Adds Standard behavior and behavior for the signup card */
-}
-.cardFull {
-  ...
-  /* Extends the Card to be full width */
-}
-.cardList > .card {
-  ...
-  /* Overwrites to use Cards in a .cardList (Project List) */
-}
-.card .card {
-  ...
-  /* Cards inside Cards are styled a bit different (like tasks), without the need of a seperate class */
-}
-```
-
-Put these classes at the start of your .css File in an extra Section and give us a hint. We will take care, that those classes will be available globaly by placing them in the `/src/styles.css` file. Check this file to get an idea what is already available.
+Check the [Modules](#modules) & [Utilities](#utilities) for examples and available classes!
 
 ---
 
 ### Use the :host Selector
-Every Component you create will automatically create the wrapping element in the HTML (e.g.: `<app-component>`). To give this wrapper some styling, use the `:host` selector in your components CSS file. No need to use a extra `div.wrapper`!
+Every Component you create will automatically create the wrapping element in the HTML (e.g.: `<app-component>`). To give this wrapper some styling, use the `:host` selector in your components CSS file. No need to use a extra `div.wrapper` or something!
 
-Check the `/src/app/task`-Component as a good example.
-
-#### This will make the whole Component a flex-row:
-```css
-:host {
-   display: flex;
-   flex-direction: row;
-}
-```
+Hint: Inspect the markup of your component to get a idea if something can be restructured.
 
 ---
 
 ### Use CSS Variables for Colors,...
-By declaring CSS Variables we can easyly change the primary color or the font-family in the whole project or the whole component.
+By declaring CSS Variables we can easily change the primary color or the font-family in the whole project or the whole component.
 
-So whenever you use a color, or a specifiy font-size, or a font, or some other property you can name a variable for that makes sense to declare, do it!
+So whenever you use a color, or a specify font-size, or a font, or some other property you can name a variable for that makes sense to declare, do it!
 
-You can declare variables to the `:host` Selector. So you can use the variable in the whole component (because everything is a child of the Host in your Component).
+You can declare variables to the `:host` Selector. So you can use the variable in the whole component (because everything is a child of the host in your Component).
 
 Check the `:root` in `/src/styles.css` to see all global Variables you can already use.
-
-We will take care of variables that can be declared in the global styles.css.
 
 ---
 
@@ -168,6 +119,8 @@ The default-behaviour of the `.button` can be extended with `.outlined` & `.roun
 
 Add the `.caption-mobile-hidden` class to only show the Icon for mobile Screens.
 
+---
+
 ### Forms
 
 - Input Elements & Textareas are styled by default.
@@ -187,11 +140,15 @@ Add the `.caption-mobile-hidden` class to only show the Icon for mobile Screens.
 </form>
 ```
 
+---
+
 ### Utilities
 - `.unstyled-list`
 - `.display-flex` with standard-behaviour `align-items: center` to make a fast flex-row.
 - `.text-center`
-- `.top-right-icon` absolute positioned icon in the top right of `.card`s
+- `.top-right-icon` absolute positioned icon in the top right of `.card`s. Should be a button Element with an i.fa-icon Element inside. Make sure the icon won't overlap content!
+
+---
 
 ### Modules
 - `.container` positions Content in the middle of the page with a maximum width.
@@ -202,10 +159,13 @@ Add the `.caption-mobile-hidden` class to only show the Icon for mobile Screens.
    - change the size via font-size on `.user-image`
    - or change height, width & font-size to get more control over placeholder-icon size
 
-Put these classes at the start of your .css File in an extra Section and give us a hint. We will take care, that those classes will be available globaly by placing them in the `/src/styles.css` file. Check this file to get an idea what is already available.
+Put these classes at the start of your .css File in an extra Section and give us a hint. We will take care, that those classes will be available globally by placing them in the `/src/styles.css` file. Check this file to get an idea what is already available.
 
+---
 
-## Mozilla's MDN CSS Guidelines
+## Further Reads
+
+### Mozilla's MDN CSS Guidelines
 
 There are some basic guidelines for CSS coding in Mozilla's MDN. These are the rules they set up for writing CSS in their documentation to help everyone understand the documentations better. Please read the whole page from the Headline [Use flexible/relative units](https://developer.mozilla.org/en-US/docs/MDN/Contribute/Guidelines/Code_guidelines/CSS#Use_flexiblerelative_units).
 
@@ -221,8 +181,8 @@ These points they mention are important for our CSS:
 
 ---
 
-## Mozilla's _Organizing your CSS_ Tipps
+### Mozilla's _Organizing your CSS_ Hints
 
-There is another nice read there about [Createing logical sections in your stylesheet](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Organizing#Create_logical_sections_in_your_stylesheet). Read that section, and the whole page if you want ;)
+There is another nice read there about [Creating logical sections in your stylesheet](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Organizing#Create_logical_sections_in_your_stylesheet). Read that section, and the whole page if you want ;)
 
-
+&copy; [LSD Team](https://github.com/codecampleipzig/communic/projects/1)
