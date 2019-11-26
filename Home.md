@@ -18,6 +18,7 @@ Be Nice!
 |Bea|@TrizML|PO-SHA|Active|
 |Nico|@Nicomnom|SM-SHA|Active|
 |Mariana|@Programmiana|SM-WC|Active|
+|Lena|@GigaHierz|SM-LSD|Active|
 
 ### Teams
 #### Team 1 LSD
