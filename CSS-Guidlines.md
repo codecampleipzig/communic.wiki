@@ -25,8 +25,8 @@
 
 ## Guidelines
 
-### Refracture
-While & after writing CSS, refacture and try to make the structure and the naming clear. Rename stuff and add comments if that is not the case. Don't create pull requests on develop-branch for stuff that need's to be refactured!
+### Refactor
+While & after writing CSS, refactor and try to make the structure and the naming clear. Rename stuff and add comments if that is not the case. Don't create pull requests on develop-branch for stuff that needs to be refactor!
 
 ---
 
@@ -53,16 +53,16 @@ Check the [Modules](#modules) & [Utilities](#utilities) for examples and availab
 ---
 
 ### Use the :host Selector
-Every Component you create will automatically create the wrapping element in the HTML (e.g.: `<app-component>`). To give this wrapper some styling, use the `:host` selector in your components CSS file. No need to use a extra `div.wrapper` or something!
+Every Component you create will automatically create the wrapping element in the HTML (e.g.: `<app-component>`). To give this wrapper some styling, use the `:host` selector in your components CSS file. No need to use an extra `div.wrapper` or something!
 
-Hint: Inspect the markup of your component to get a idea if something can be restructured.
+Hint: Inspect the markup of your component, if something can be restructured.
 
 ---
 
 ### Use CSS Variables for Colors,...
 By declaring CSS Variables we can easily change the primary color or the font-family in the whole project or the whole component.
 
-So whenever you use a color, or a specify font-size, or a font, or some other property you can name a variable for that makes sense to declare, do it!
+So whenever you use a color, or a specify font-size, or a font, or some other property that can be used globaly, declare a variable for it!
 
 You can declare variables to the `:host` Selector. So you can use the variable in the whole component (because everything is a child of the host in your Component).
 
@@ -71,7 +71,7 @@ Check the `:root` in `/src/styles.css` to see all global Variables you can alrea
 ---
 
 ### Font Awesome Icon Font
-The Font Awesome Icon font is already integrated as a icon font. That means you can set `font-family: "Font Awesome 5 Free";` and letters will turn into icons. Check the [Font Awesome Gallery](https://fontawesome.com/icons?d=gallery&m=free) to see all icons. Choose one and use the HTML right unter the Headline to paste the Icon.
+The Font Awesome Icon font is already integrated as an icon font. That means you can set `font-family: "Font Awesome 5 Free";` and letters will turn into icons. Check the [Font Awesome Gallery](https://fontawesome.com/icons?d=gallery&m=free) to see all icons. Choose one and use the HTML right unter the Headline to paste the Icon.
 
 #### Button with Icon example
 
@@ -98,14 +98,14 @@ font-weight: 600; /* semi-bold */
 font-weight: 700; /* bold */
 ```
 
-__Warning__: Actually we use the `light` style as regular, while regular would actually be `400`. But `400` looks like shit (at least in Firefox), so we decided to not use it.
+__Warning__: Actually we use the `light` style as regular, while regular would actually be `400`. But `400` looks like shit (at least in Firefox), so we decided not to use it.
 
 ---
 
 ## Styleguides
 
 ### Buttons
-Buttons might be `button` or `a`-Elements with an optional `i.fa` (Fontawesome-Icon) inside. If that is the case the caption need's to be in a `span`-Element. 
+Buttons might be `button` or `a`-Elements with an optional `i.fa` (Fontawesome-Icon) inside. If that is the case the caption needs to be in a `span`-Element. 
 
 The `.button`-class enables the styling, so that `a` & `button` can be used for other cases too.
 
@@ -153,7 +153,7 @@ Add the `.caption-mobile-hidden` class to only show the Icon for mobile Screens.
 ### Modules
 - `.container` positions Content in the middle of the page with a maximum width.
 - `.card` adds background for different content sections. Usually inside or together with a .container
-   - `.card-list > .card` makes it ready to use in `flex` or `grid`. And adds a hover-state, because usually there is a interaction in `.card-list`.
+   - `.card-list > .card` makes it ready to use in `flex` or `grid`. And adds a hover-state, because usually there is an interaction in `.card-list`.
    - `.card` inside `.card` looks like a TaskListItem.
 - `.user-image` containing an image or an font-awesome icon as placeholder
    - change the size via font-size on `.user-image`
