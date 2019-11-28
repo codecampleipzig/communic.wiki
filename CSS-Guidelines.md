@@ -146,7 +146,7 @@ Add the `.caption-mobile-hidden` class to only show the Icon for mobile Screens.
 - `.unstyled-list`
 - `.display-flex` with standard-behaviour `align-items: center` to make a fast flex-row.
 - `.text-center`
-- `.top-right-icon` absolute positioned icon in the top right of `.card`s. Should be a button Element with an i.fa-icon Element inside. Make sure the icon won't overlap content!
+- `.top-right-icons` absolute positioned div in the top right of `.card`s. Should contain button Elements with  i.fa-icon Elements inside. Make sure this area won't overlap content!
 
 ---
 
