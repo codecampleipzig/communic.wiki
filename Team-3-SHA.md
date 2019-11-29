@@ -16,3 +16,12 @@ POs are adding the user stories we defined so far in there, but you already know
 Need confirmation whether to enter two new user stories for the toolbar:
 * UI - Responsive toolbar OR Responsive Home page
 * UI - Toolbar > UserThumbnail to have round shape
+
+### Epic for search - for future implementation:
+* (Suggestion) Fuzzy search - check out the following resources for implementation:
+https://www.postgresql.org/docs/9.1/fuzzystrmatch.html
+* Search for Projects in Project Description and Goal
+* Search for Users 
+* Search for Tasks
+* Once we have project tags --> implement searching by tags
+* (Suggestion) 
