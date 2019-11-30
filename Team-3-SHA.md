@@ -14,8 +14,8 @@ POs are adding the user stories we defined so far in there, but you already know
 
 ### ~~Note for Toolbar - TODO:~~
 ~~Need confirmation whether to enter two new user stories for the toolbar:~~
-* [ ] ~~UI - Responsive toolbar OR Responsive Home page~~
-* [ ] ~~UI - Toolbar > UserThumbnail to have round shape~~
+* [x] ~~UI - Responsive toolbar OR Responsive Home page~~
+* [x] ~~UI - Toolbar > UserThumbnail to have round shape~~
 
 ### Epic for search - for future implementation:
 * (Suggestion) Fuzzy search - check out the following resources for implementation:
