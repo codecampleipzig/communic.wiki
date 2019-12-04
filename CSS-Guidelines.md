@@ -20,6 +20,7 @@
 - [Further Reads](#further-reads)
    - [Mozilla's MDN CSS Guidelines](#mozillas-mdn-css-guidelines)
    - [Mozilla's Organizing your CSS Hints](#mozillas-organizing-your-css-hints)
+   - [Storytelling CSS Class Names](#storytelling-css-class-names)
 
 <!-- /TOC -->
 
@@ -184,5 +185,15 @@ These points they mention are important for our CSS:
 ### Mozilla's _Organizing your CSS_ Hints
 
 There is another nice read there about [Creating logical sections in your stylesheet](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Organizing#Create_logical_sections_in_your_stylesheet). Read that section, and the whole page if you want ;)
+
+---
+
+### Storytelling CSS Class Names
+
+This is not a convetion yet. But still interessting.
+
+[Storytelling CSS Class Names on Medium](https://medium.com/@elad/storytelling-css-class-names-887a78798f07)
+
+---
 
 &copy; [LSD Team](https://github.com/codecampleipzig/communic/projects/1)
